@@ -1,0 +1,94 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f6fa;
+  color: #20212a;
+  font-family: -apple-system, sans-serif;
+}
+
+.app {
+  max-width: 750px;
+  min-height: 100vh;
+  margin: auto;
+  background: white;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  padding: 22px;
+  border-bottom: 1px solid #eee;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 27px;
+  letter-spacing: 3px;
+}
+
+header p {
+  margin: 5px 0 0;
+  color: #888;
+  font-size: 12px;
+}
+
+#chat {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.message {
+  padding: 14px 17px;
+  margin-bottom: 15px;
+  border-radius: 17px;
+  line-height: 1.6;
+  max-width: 85%;
+  overflow-wrap: anywhere;
+}
+
+.ai {
+  background: #f0f1f5;
+  margin-right: auto;
+}
+
+.user {
+  background: #252a40;
+  color: white;
+  margin-left: auto;
+}
+
+#chatForm {
+  display: flex;
+  gap: 9px;
+  padding: 15px;
+  border-top: 1px solid #eee;
+}
+
+#userInput {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 13px;
+  font-size: 16px;
+}
+
+button {
+  border: none;
+  border-radius: 13px;
+  background: #252a40;
+  color: white;
+  padding: 0 20px;
+  font-size: 15px;
+}
+
+#status {
+  padding: 0 16px 12px;
+  color: #999;
+  font-size: 11px;
+}
